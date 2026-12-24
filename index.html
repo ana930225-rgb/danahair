@@ -31,6 +31,29 @@ td:last-child{text-align:right}
 .bar div{max-width:720px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .btn{display:block;text-align:center;text-decoration:none;font-weight:700;border-radius:10px;padding:13px;border:1px solid var(--main);color:var(--main);background:#fff;font-family:inherit;font-size:17px;line-height:1.7;cursor:pointer}
 .btn.fill{background:var(--main);color:#fff}
+@media (min-width:900px){
+body{font-size:18px}
+.wrap{max-width:1040px;padding:0 32px}
+section{padding:64px 0}
+h2{font-size:28px}
+.hero{display:grid;grid-template-columns:1fr 440px;column-gap:56px;grid-template-rows:1fr auto auto auto auto 1fr;padding-top:56px;padding-bottom:56px}
+.hero>*{grid-column:1}
+.hero .tag{grid-row:2;justify-self:start}
+.hero h1{grid-row:3;font-size:48px}
+.hero p:nth-of-type(1){grid-row:4}
+.hero p:nth-of-type(2){grid-row:5}
+.hero .shot{grid-column:2;grid-row:1/-1;margin-top:0!important;align-self:center}
+section:has(>.card){display:grid;grid-template-columns:1fr 1fr;gap:14px}
+section:has(>.card)>h2,section:has(>.card)>p{grid-column:1/-1;margin-bottom:0}
+section:has(>.card)>.card{margin:0!important}
+section>.card:only-of-type{grid-column:1/-1}
+.grid{grid-template-columns:repeat(4,1fr);gap:14px}
+section:has(>table){columns:2;column-gap:32px}
+section:has(>table)>h2,section:has(>table)>p{column-span:all}
+section>h3{break-after:avoid;margin-top:0!important}
+table{break-inside:avoid;margin-bottom:22px}
+.bar div{max-width:520px}
+}
 </style>
 </head>
 <body>
